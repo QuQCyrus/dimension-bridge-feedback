@@ -1,0 +1,33 @@
+name: 报告软件问题
+description: 反馈报错、崩溃或功能异常
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 这条反馈会公开显示。涉及私聊、个人资料或 AI 内容举报时，请使用次元桥里的「私密反馈与举报」。
+  - type: input
+    id: version
+    attributes:
+      label: 次元桥版本
+      placeholder: 在「个人中心 → 设置 → 应用更新」查看
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 遇到的问题
+      description: 写下看到的现象或提示，以及你期望的结果。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 从打开软件到遇到问题，你做了哪些操作？
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: 诊断信息或截图（选填）
+      description: 可在「个人中心 → 反馈」导出诊断信息。上传截图前请遮挡个人资料。
