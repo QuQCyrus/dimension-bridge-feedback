@@ -1,0 +1,20 @@
+name: 提出功能建议
+description: 建议新增功能或改进使用体验
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: 这条反馈会公开显示。请通过次元桥里的「私密反馈与举报」提交含个人资料的内容。
+  - type: textarea
+    id: use-case
+    attributes:
+      label: 你想完成什么？
+      description: 简单描述你使用次元桥的场景和遇到的困难。
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 希望怎么改进？
+    validations:
+      required: true
